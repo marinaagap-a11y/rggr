@@ -1,0 +1,201 @@
+Make,Model,Vehicle_Class,Engine_Size_L,Cylinders,Transmission,Fuel_Type,Fuel_Consumption_City,Fuel_Consumption_Hwy,Fuel_Consumption_Comb,Fuel_Consumption_Comb_mpg,CO2_Emissions
+Audi,Model_001,Subcompact,4.5,8,AS10,X,17.9,10.5,14.6,16,326
+Honda,Model_002,Minivan,2.1,4,M5,X,8.8,6.7,7.9,30,185
+Subaru,Model_003,Minivan,1.4,6,AM7,Z,9.6,6.9,8.4,28,176
+Jeep,Model_004,Full-size,3.2,4,AS8,X,10.3,7.1,8.9,26,202
+Kia,Model_005,Minivan,1.3,4,AV,Z,4.8,6.1,5.4,44,138
+Volkswagen,Model_006,Mid-size,5.9,4,AV,Z,17.1,10.2,14.0,17,327
+Subaru,Model_007,Two-seater,1.2,4,M6,Z,5.9,5.4,5.7,41,134
+Chevrolet,Model_008,SUV - Small,4.2,12,AV,Z,18.0,13.3,15.9,15,383
+Audi,Model_009,Pickup truck,3.4,6,M5,D,12.3,7.8,10.3,23,237
+Hyundai,Model_010,Subcompact,4.7,4,AM7,E,16.8,9.0,13.3,18,319
+BMW,Model_011,Two-seater,2.8,6,AM7,X,11.3,7.6,9.6,25,224
+Audi,Model_012,Full-size,1.9,8,AS6,X,11.8,9.6,10.8,22,254
+Kia,Model_013,Minivan,6.4,12,AM7,X,24.6,17.6,21.5,11,489
+Kia,Model_014,Pickup truck,5.6,4,AS10,X,16.0,12.0,14.2,17,326
+Volkswagen,Model_015,Minivan,5.7,4,AM7,Z,17.8,12.3,15.3,15,344
+Chevrolet,Model_016,Compact,2.4,4,M6,D,9.3,6.5,8.0,29,185
+Honda,Model_017,Compact,1.2,4,AM7,X,6.1,4.9,5.6,42,133
+Volkswagen,Model_018,Pickup truck,2.7,4,AS6,X,10.5,7.3,9.1,26,202
+Volkswagen,Model_019,Pickup truck,4.0,6,AS8,X,16.4,8.8,13.0,18,318
+BMW,Model_020,Full-size,2.8,4,M5,Z,11.5,7.3,9.6,25,225
+Mercedes-Benz,Model_021,Pickup truck,5.6,4,M6,Z,17.8,12.4,15.4,15,358
+Chevrolet,Model_022,Mid-size,2.5,4,AS10,X,11.6,6.4,9.3,25,222
+Ford,Model_023,Minivan,6.3,4,AS8,D,17.0,11.3,14.4,16,327
+Volkswagen,Model_024,Two-seater,3.5,4,M6,Z,13.4,8.5,11.2,21,261
+Mazda,Model_025,Station wagon,5.6,4,A8,X,17.0,10.1,13.9,17,317
+Volvo,Model_026,Pickup truck,2.1,3,AV,Z,7.9,4.9,6.6,36,166
+Mercedes-Benz,Model_027,Subcompact,3.3,4,A8,Z,11.9,8.9,10.6,22,237
+Ford,Model_028,Compact,4.8,4,AM7,X,14.4,10.7,12.7,19,295
+Mazda,Model_029,Mid-size,1.8,6,AS8,X,7.7,7.1,7.4,32,174
+Chevrolet,Model_030,Station wagon,1.7,4,AM7,X,7.9,5.6,6.9,34,163
+Toyota,Model_031,Two-seater,6.3,4,AV,X,18.8,12.5,16.0,15,367
+Mazda,Model_032,Station wagon,4.9,4,M6,D,12.4,9.5,11.1,21,250
+Hyundai,Model_033,Pickup truck,1.2,8,AV,D,8.6,7.2,8.0,29,181
+Mercedes-Benz,Model_034,Full-size,3.2,4,AS6,X,11.4,9.4,10.5,22,248
+Subaru,Model_035,Compact,3.4,6,AV,X,15.2,9.6,12.7,19,293
+Mazda,Model_036,Compact,5.1,8,AS6,X,18.5,12.5,15.8,15,373
+Nissan,Model_037,Full-size,2.4,4,AV,X,11.4,7.0,9.4,25,222
+Toyota,Model_038,Minivan,2.0,8,M5,D,7.5,7.5,7.5,31,156
+Kia,Model_039,SUV - Small,1.4,6,AS6,X,10.8,6.9,9.0,26,211
+Kia,Model_040,Mid-size,3.4,4,AS8,X,13.5,9.4,11.7,20,289
+Jeep,Model_041,Compact,4.8,4,AM7,X,16.1,12.1,14.3,16,342
+Hyundai,Model_042,Subcompact,1.3,6,AS10,Z,6.5,6.1,6.3,37,150
+Mazda,Model_043,Compact,6.0,4,AM7,X,18.9,13.8,16.6,14,377
+Mazda,Model_044,Station wagon,3.4,12,A8,Z,18.3,13.3,16.0,15,375
+Jeep,Model_045,Compact,2.3,4,AM7,X,6.5,6.6,6.5,36,157
+Volvo,Model_046,Compact,1.5,6,M6,Z,11.0,7.9,9.6,25,221
+Volvo,Model_047,SUV - Small,2.0,4,M5,Z,10.6,7.8,9.3,25,218
+Jeep,Model_048,SUV - Small,6.1,8,AV,X,18.8,13.6,16.5,14,395
+Volvo,Model_049,Two-seater,4.5,6,A8,X,16.2,12.4,14.5,16,330
+BMW,Model_050,Minivan,3.8,4,M6,D,12.3,8.3,10.5,22,235
+Mazda,Model_051,Subcompact,4.6,3,M6,D,13.0,9.8,11.6,20,275
+Audi,Model_052,Compact,3.4,4,AS6,X,13.0,7.9,10.7,22,252
+Honda,Model_053,Compact,5.0,3,AM7,X,11.5,9.7,10.7,22,256
+Nissan,Model_054,Mid-size,1.3,4,AS8,D,7.0,3.5,5.4,44,130
+BMW,Model_055,SUV - Small,4.1,6,AS10,Z,14.9,10.8,13.1,18,299
+Chevrolet,Model_056,Subcompact,1.9,6,AS8,X,11.5,7.5,9.7,24,228
+BMW,Model_057,Two-seater,1.7,6,A8,D,8.6,5.4,7.2,33,158
+Audi,Model_058,Minivan,2.9,8,M5,X,14.1,9.5,12.0,20,276
+Chevrolet,Model_059,Full-size,1.5,6,AS8,Z,10.2,5.4,8.0,29,190
+Nissan,Model_060,Minivan,1.5,6,AV,X,9.2,7.7,8.5,28,194
+Audi,Model_061,Station wagon,2.7,6,AS8,X,12.0,7.8,10.1,23,254
+Ford,Model_062,Compact,6.4,4,A8,X,17.9,15.2,16.7,14,372
+Honda,Model_063,Two-seater,2.0,4,AS10,Z,7.0,6.1,6.6,36,149
+Nissan,Model_064,Station wagon,1.1,4,AS8,X,7.6,4.4,6.2,38,136
+Mazda,Model_065,Subcompact,5.2,4,AV,X,15.0,10.4,12.9,18,294
+Volvo,Model_066,Full-size,5.4,4,AS6,X,16.1,9.8,13.3,18,303
+Ford,Model_067,SUV - Small,2.9,4,M5,X,11.2,8.0,9.8,24,217
+Hyundai,Model_068,Two-seater,3.6,8,A8,E,13.1,10.2,11.8,20,280
+Nissan,Model_069,Two-seater,4.6,6,AS6,X,14.0,12.0,13.1,18,300
+Hyundai,Model_070,Compact,1.3,3,AS6,Z,6.2,4.6,5.5,43,129
+Chevrolet,Model_071,Pickup truck,6.2,4,AS6,D,15.9,11.4,13.9,17,319
+Ford,Model_072,Two-seater,5.9,3,M6,X,17.6,11.9,15.0,16,342
+Honda,Model_073,Mid-size,2.4,4,M5,X,7.9,6.9,7.5,31,187
+Mazda,Model_074,Full-size,1.1,4,AS10,X,7.7,6.5,7.2,33,174
+Jeep,Model_075,Full-size,6.1,8,AM7,X,20.8,14.9,18.1,13,405
+Mazda,Model_076,Mid-size,3.8,4,M5,X,11.8,11.5,11.7,20,256
+Audi,Model_077,Mid-size,4.0,8,M6,X,15.7,10.7,13.4,18,319
+Mazda,Model_078,Mid-size,4.8,12,AM7,Z,22.4,14.3,18.8,13,432
+Subaru,Model_079,Full-size,4.4,4,M5,X,14.5,11.1,13.0,18,288
+Volkswagen,Model_080,Minivan,6.2,6,AS6,X,19.8,11.8,16.2,15,384
+Jeep,Model_081,Full-size,6.2,6,A8,Z,20.0,14.4,17.5,13,407
+BMW,Model_082,Pickup truck,5.8,4,AM7,X,18.4,12.0,15.5,15,362
+Volvo,Model_083,Compact,4.5,4,AV,D,12.1,7.7,10.1,23,241
+Toyota,Model_084,Station wagon,5.4,6,AV,Z,18.0,10.8,14.8,16,333
+Honda,Model_085,Minivan,4.7,6,AS8,X,17.8,10.5,14.5,16,323
+Ford,Model_086,SUV - Small,4.2,8,AM7,Z,16.5,9.3,13.3,18,321
+Volkswagen,Model_087,Station wagon,1.7,8,A8,X,12.2,7.4,10.0,24,221
+Honda,Model_088,Compact,5.5,6,AS10,X,17.6,12.8,15.4,15,348
+Ford,Model_089,Pickup truck,5.5,12,M6,X,22.5,14.8,19.0,12,433
+Volvo,Model_090,Pickup truck,4.4,6,AS6,X,15.7,11.9,14.0,17,341
+Mercedes-Benz,Model_091,SUV - Small,5.5,6,AS8,Z,18.8,13.7,16.5,14,387
+Mercedes-Benz,Model_092,Minivan,4.6,6,AV,X,17.7,12.1,15.2,15,360
+Hyundai,Model_093,Mid-size,2.1,4,M6,X,9.2,6.6,8.0,29,187
+Honda,Model_094,Minivan,2.5,6,M6,X,9.8,5.9,8.0,29,181
+Mercedes-Benz,Model_095,Pickup truck,2.2,6,AS6,Z,11.7,6.9,9.5,25,225
+Subaru,Model_096,Full-size,3.1,4,AS10,X,14.3,7.7,11.3,21,250
+Jeep,Model_097,Compact,1.2,8,AS10,D,8.9,5.4,7.3,32,161
+Ford,Model_098,SUV - Small,4.4,4,AM7,X,12.1,9.5,10.9,22,259
+Hyundai,Model_099,Compact,2.9,6,AV,D,10.8,8.5,9.8,24,217
+Mazda,Model_100,Subcompact,4.6,6,AS10,E,16.2,9.5,13.2,18,305
+Ford,Model_101,Subcompact,3.1,6,A8,D,10.9,8.9,10.0,24,231
+Hyundai,Model_102,Minivan,4.7,4,AS10,D,13.6,9.2,11.6,20,265
+Volvo,Model_103,Pickup truck,2.9,8,M6,X,15.7,9.8,13.0,18,286
+Honda,Model_104,Pickup truck,2.4,6,AS6,Z,12.2,7.2,10.0,24,227
+Volvo,Model_105,Mid-size,3.7,4,A8,X,12.5,7.9,10.4,23,235
+Jeep,Model_106,Mid-size,4.8,3,AM7,X,15.6,8.3,12.3,19,287
+Jeep,Model_107,Mid-size,2.9,6,AV,X,10.7,10.1,10.4,23,242
+Volkswagen,Model_108,Full-size,6.2,4,AM7,Z,17.3,13.6,15.6,15,365
+Volvo,Model_109,Station wagon,1.2,4,M6,X,6.4,3.9,5.3,44,118
+Audi,Model_110,Two-seater,3.3,6,A8,Z,13.3,8.6,11.2,21,264
+Mazda,Model_111,Station wagon,6.3,4,A8,D,16.1,10.8,13.7,17,305
+Nissan,Model_112,Compact,4.0,6,A8,Z,14.7,9.8,12.5,19,275
+Volvo,Model_113,Station wagon,3.3,4,M6,Z,10.7,6.4,8.8,27,185
+Volkswagen,Model_114,Full-size,4.1,6,M6,D,13.8,8.2,11.3,21,258
+Chevrolet,Model_115,Compact,4.2,4,AM7,E,13.5,11.1,12.4,19,282
+Subaru,Model_116,Station wagon,5.0,6,AS8,Z,17.2,11.0,14.4,16,340
+Ford,Model_117,Full-size,1.7,4,AM7,D,7.6,4.9,6.4,37,143
+Jeep,Model_118,Two-seater,2.4,6,AV,E,11.4,6.8,9.3,25,218
+Chevrolet,Model_119,Station wagon,4.2,4,AS6,D,11.7,8.4,10.2,23,243
+Volkswagen,Model_120,Full-size,5.8,8,A8,X,21.7,13.7,18.1,13,414
+Hyundai,Model_121,Mid-size,4.1,6,AS8,X,15.3,9.6,12.7,19,297
+Nissan,Model_122,Pickup truck,2.3,12,AS6,X,17.0,9.5,13.6,17,324
+Mazda,Model_123,Mid-size,4.7,6,AS8,X,17.1,12.3,14.9,16,336
+Mazda,Model_124,Pickup truck,5.1,4,AS10,Z,18.1,9.2,14.1,17,327
+Mazda,Model_125,SUV - Small,2.3,8,AS10,Z,13.3,9.2,11.5,20,261
+Subaru,Model_126,SUV - Small,3.1,4,M5,D,10.3,5.0,7.9,30,174
+Nissan,Model_127,SUV - Small,3.9,4,AS10,X,14.4,9.6,12.2,19,271
+Subaru,Model_128,Two-seater,3.7,3,AM7,D,10.1,7.7,9.0,26,199
+Jeep,Model_129,Mid-size,3.1,6,AS10,Z,12.2,9.8,11.1,21,258
+Subaru,Model_130,Pickup truck,2.6,6,M6,Z,11.3,8.0,9.8,24,214
+Toyota,Model_131,Full-size,1.5,4,A8,D,6.2,6.0,6.1,39,137
+Nissan,Model_132,Compact,1.3,8,AM7,Z,9.4,9.4,9.4,25,225
+Audi,Model_133,Full-size,6.3,4,AS6,X,18.7,12.0,15.7,15,368
+Nissan,Model_134,Compact,5.7,4,M5,D,13.8,9.4,11.8,20,270
+Volkswagen,Model_135,Subcompact,3.0,4,M5,X,11.3,7.8,9.7,24,239
+Toyota,Model_136,Full-size,6.3,4,M5,X,18.2,11.9,15.4,15,372
+Mazda,Model_137,Station wagon,4.7,4,AS6,D,12.6,8.1,10.6,22,246
+Volkswagen,Model_138,Station wagon,3.7,6,AS6,X,14.9,9.2,12.3,19,266
+Volkswagen,Model_139,Minivan,3.7,6,AS6,Z,13.6,11.2,12.5,19,297
+Jeep,Model_140,Mid-size,1.5,4,AS6,X,8.6,6.3,7.6,31,158
+Kia,Model_141,Compact,1.5,4,M5,D,8.2,4.4,6.5,36,163
+BMW,Model_142,Compact,4.3,3,M5,X,13.6,6.8,10.5,22,252
+Toyota,Model_143,Mid-size,4.0,8,AS8,E,15.6,9.7,12.9,18,313
+Volkswagen,Model_144,Two-seater,2.2,4,AM7,Z,8.6,7.0,7.9,30,185
+BMW,Model_145,Minivan,6.2,6,A8,X,19.4,11.3,15.8,15,364
+BMW,Model_146,Two-seater,5.3,12,AS10,Z,21.8,15.2,18.8,13,433
+Toyota,Model_147,Two-seater,1.6,6,AS10,E,8.4,5.8,7.2,33,163
+Kia,Model_148,Two-seater,6.1,8,M6,X,21.3,14.1,18.1,13,428
+Chevrolet,Model_149,Mid-size,6.4,4,M5,X,18.3,12.5,15.7,15,370
+Hyundai,Model_150,Two-seater,6.5,6,M6,X,20.6,13.7,17.5,13,407
+Audi,Model_151,Station wagon,1.3,6,AM7,X,10.4,6.0,8.4,28,189
+Hyundai,Model_152,SUV - Small,5.1,6,AM7,Z,17.0,11.3,14.4,16,355
+Nissan,Model_153,Subcompact,4.0,4,M6,Z,11.9,8.5,10.4,23,249
+Mazda,Model_154,Compact,4.9,4,M5,X,14.8,10.8,13.0,18,289
+Audi,Model_155,Compact,6.3,4,M6,X,19.3,13.0,16.5,14,379
+Nissan,Model_156,Subcompact,4.8,6,AS10,Z,17.5,10.1,14.2,17,337
+Volkswagen,Model_157,Mid-size,5.6,8,AS8,X,20.6,13.3,17.3,14,395
+Mazda,Model_158,Full-size,5.8,6,AS10,X,18.1,12.8,15.7,15,367
+Ford,Model_159,Mid-size,5.6,3,AV,D,14.4,9.4,12.2,19,291
+Toyota,Model_160,Compact,3.3,8,M5,Z,16.1,10.3,13.5,17,286
+Audi,Model_161,Compact,2.2,4,M5,Z,8.5,6.2,7.5,31,173
+Audi,Model_162,Subcompact,3.2,4,A8,D,9.8,7.0,8.5,28,197
+Volvo,Model_163,Two-seater,5.9,4,AS6,X,19.9,12.3,16.5,14,380
+Volkswagen,Model_164,Mid-size,1.8,6,AV,D,7.8,6.1,7.0,34,165
+Chevrolet,Model_165,Pickup truck,3.8,4,AM7,X,10.8,9.3,10.1,23,240
+BMW,Model_166,Subcompact,2.3,6,M5,X,12.8,8.6,10.9,22,254
+Mazda,Model_167,Station wagon,4.2,8,M6,X,18.3,9.7,14.4,16,331
+Volkswagen,Model_168,Compact,5.7,4,AV,X,16.5,12.3,14.6,16,344
+Mercedes-Benz,Model_169,Subcompact,5.8,6,A8,Z,18.7,12.9,16.1,15,374
+Kia,Model_170,Mid-size,2.3,4,AM7,X,8.1,5.7,7.0,34,161
+BMW,Model_171,Compact,6.0,4,AS6,X,17.8,12.6,15.5,15,349
+Toyota,Model_172,Full-size,4.3,4,AS6,X,15.4,9.2,12.6,19,280
+BMW,Model_173,Subcompact,2.9,4,A8,X,10.2,7.3,8.9,26,196
+Chevrolet,Model_174,Minivan,4.9,6,A8,Z,17.9,10.9,14.8,16,346
+Jeep,Model_175,Compact,3.6,4,M6,X,13.0,8.8,11.1,21,257
+Volvo,Model_176,Mid-size,3.1,6,M5,Z,13.6,8.1,11.1,21,246
+BMW,Model_177,SUV - Small,4.9,6,AS6,X,16.3,12.2,14.5,16,342
+Toyota,Model_178,Pickup truck,2.4,6,AM7,Z,11.0,7.7,9.5,25,231
+Chevrolet,Model_179,Two-seater,2.8,6,AV,D,8.5,6.9,7.8,30,176
+Hyundai,Model_180,Mid-size,3.4,6,AM7,X,12.9,9.9,11.6,20,255
+Audi,Model_181,Station wagon,2.4,4,AS8,Z,11.2,6.6,9.1,26,205
+Jeep,Model_182,Station wagon,3.2,4,AS8,X,10.4,8.8,9.7,24,232
+Volvo,Model_183,SUV - Small,4.1,8,A8,X,15.8,12.1,14.1,17,332
+Audi,Model_184,Two-seater,5.1,6,M6,E,18.1,10.4,14.6,16,331
+Kia,Model_185,Minivan,5.2,4,AS8,X,16.4,11.8,14.3,16,344
+Nissan,Model_186,SUV - Small,5.5,4,AS6,X,17.4,9.9,14.0,17,336
+Jeep,Model_187,SUV - Small,5.1,4,AM7,Z,14.3,11.7,13.1,18,298
+Jeep,Model_188,Compact,4.7,8,AM7,X,21.1,13.9,17.9,13,409
+Hyundai,Model_189,Station wagon,2.3,3,A8,D,6.2,6.0,6.1,39,137
+Hyundai,Model_190,Compact,3.2,4,M5,X,11.7,6.0,9.1,26,207
+Mazda,Model_191,Pickup truck,3.6,4,M5,D,10.4,8.1,9.4,25,226
+Subaru,Model_192,Two-seater,1.5,4,AV,Z,6.4,7.6,6.9,34,163
+BMW,Model_193,Minivan,3.9,8,A8,Z,15.8,10.7,13.5,17,320
+Jeep,Model_194,Minivan,3.4,4,AS10,D,10.2,7.0,8.8,27,210
+Audi,Model_195,Mid-size,5.4,8,AV,X,18.8,12.0,15.7,15,378
+Toyota,Model_196,SUV - Small,6.4,4,AS10,E,19.7,12.7,16.6,14,377
+Honda,Model_197,Pickup truck,4.1,8,M5,X,16.5,12.4,14.7,16,344
+Subaru,Model_198,Station wagon,2.8,4,A8,X,9.1,8.0,8.6,27,182
+Honda,Model_199,Minivan,1.2,3,AS10,X,4.6,7.5,5.9,40,126
+Volvo,Model_200,Pickup truck,6.1,6,A8,X,20.2,13.1,17.0,14,394
